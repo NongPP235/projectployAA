@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>TrueMoney Finder - Complete Edition</title>
+  
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet-routing-machine@latest/dist/leaflet-routing-machine.css" />
+  
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="header">🟠 ค้นหาจุดรับ TrueMoney (รัศมี 30 กม.)</div>
+  <div id="map">
+    <button class="locate-btn" onclick="goToMyLocation()">🎯</button>
+  </div>
+  <div class="list-container" id="shop-list"></div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://unpkg.com/leaflet-routing-machine@latest/dist/leaflet-routing-machine.js"></script>
+  
+  <script src="script.js"></script>
+</body>
+
+</html>
